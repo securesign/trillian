@@ -19,10 +19,10 @@ FROM --platform=linux/arm64   quay.io/securesign/trillian-createtree@sha256:46c5
 FROM --platform=linux/ppc64le quay.io/securesign/trillian-createtree@sha256:1f8564116dabedced3a2bcbcc5e78a9c169ecc342737bc3411476e460246aaf0 AS createtree-ppc64le
 FROM --platform=linux/s390x   quay.io/securesign/trillian-createtree@sha256:b820547738590d245f96d5a0d229d978fe55377caa911a31526232171d0a9806 AS createtree-s390x
 
-FROM --platform=linux/amd64   quay.io/securesign/trillian-updatetree@sha256:c85507f1fb1278e9b3cdee1ee4695eb44014057cfa068cde5be81718e195a37b AS updatetree-amd64
-FROM --platform=linux/arm64   quay.io/securesign/trillian-updatetree@sha256:79b0c19fd790be6243bf279d093fcbcfeb29751d5aa38f144a2017edeacd2133 AS updatetree-arm64
-FROM --platform=linux/ppc64le quay.io/securesign/trillian-updatetree@sha256:dc475567c0d44317a0ad1ba18f6f8f3653888fb344f2be5c08c4797ff9002744 AS updatetree-ppc64le
-FROM --platform=linux/s390x   quay.io/securesign/trillian-updatetree@sha256:e1cdf1053621532954d08d7f2af3461dffca55f66596a8b28e78462ed574eb2b AS updatetree-s390x
+FROM --platform=linux/amd64   quay.io/securesign/trillian-updatetree@sha256:7e226664b42426d5794cc64c90cdb008c7c5f2dcd38326bd179a48ae9be1a864 AS updatetree-amd64
+FROM --platform=linux/arm64   quay.io/securesign/trillian-updatetree@sha256:4b54e4d8748d72505e588cdca57613bc1929c5f4d23e7221a1c6e249821d85d0 AS updatetree-arm64
+FROM --platform=linux/ppc64le quay.io/securesign/trillian-updatetree@sha256:9a48472528e271a3a323809bab3ab88cfb87611d851cb9fee69e625ad27a7b39 AS updatetree-ppc64le
+FROM --platform=linux/s390x   quay.io/securesign/trillian-updatetree@sha256:36ff7d5fde9bde7bff9c46eb137b785351c8dab3b29ae9efcc6e5fdfefc7fffb AS updatetree-s390x
 
 FROM registry.redhat.io/ubi9/go-toolset:9.9-1796061122@sha256:03becdb9dd4e40dc65cd68fdf2c97e3a9ea513ef68990de6438ce67909c62d5d AS packager
 USER root
