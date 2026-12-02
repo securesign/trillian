@@ -1,4 +1,4 @@
-FROM registry.redhat.io/rhel9/mariadb-105@sha256:23894c12a249644b1c69a7a1ff2435031f2ad9118671dc6b249a2c8db8562abe
+FROM registry.redhat.io/rhel9/mariadb-105@sha256:f9b2055f250893ea8b062891ad97c4893307c10ea5db0fffd4e90c49be0292ed
 
 USER root
 
