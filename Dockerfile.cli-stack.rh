@@ -16,10 +16,10 @@ RUN go mod download && \
     make -f Build-clis.mak createtree-cross-platform && \
     make -f Build-clis.mak updatetree-cross-platform
 
-FROM --platform=linux/amd64   quay.io/securesign/trillian-createtree@sha256:4aa5011bea4cb0e6a1cc2b7713bb595f69706911c1516e9a5957672235ffc432 AS createtree-amd64
-FROM --platform=linux/arm64   quay.io/securesign/trillian-createtree@sha256:4a064ded8bed00f2abb4d2edd14fce4f7bc6c464a438add9a3f78fc9f9ec4620 AS createtree-arm64
-FROM --platform=linux/ppc64le quay.io/securesign/trillian-createtree@sha256:61cfd4e32149ec87ef876063a59a9703dbd71f7db61e3ba0042bca42a1d9b315 AS createtree-ppc64le
-FROM --platform=linux/s390x   quay.io/securesign/trillian-createtree@sha256:c1c381ed230b8940369529ced4f400a55d6502a3e3de811044f604a8f3786c96 AS createtree-s390x
+FROM --platform=linux/amd64   quay.io/securesign/trillian-createtree@sha256:07b150dbc154b1ec69e58339e14728ac5a3a969519152ce0359a3237f1239515 AS createtree-amd64
+FROM --platform=linux/arm64   quay.io/securesign/trillian-createtree@sha256:4b14fae58f2bd19831ad772b153bc1fbe1a324e915cbf6d5a33d119829674da8 AS createtree-arm64
+FROM --platform=linux/ppc64le quay.io/securesign/trillian-createtree@sha256:1cfd1b39e1660a520d1d9c61e4beae64fad1f36d81645c7947b9ac18478fe812 AS createtree-ppc64le
+FROM --platform=linux/s390x   quay.io/securesign/trillian-createtree@sha256:abc9f081cc4a3d8ff5af3255b03b9b3bbfaf96540fae8e2622010642bf0327af AS createtree-s390x
 
 FROM --platform=linux/amd64   quay.io/securesign/trillian-updatetree@sha256:1566c96aacc79917f7ba635e46cabdc2c023cc7a81ab9808976450c005ad6ec3 AS updatetree-amd64
 FROM --platform=linux/arm64   quay.io/securesign/trillian-updatetree@sha256:347cc803778ec889950d2e9000dd01a1638f4574ebf48d9b8f2dcae6f21d2599 AS updatetree-arm64
