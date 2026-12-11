@@ -1,4 +1,4 @@
-FROM registry.redhat.io/rhel9/redis-6@sha256:c077164ab93dd130bf6ad357c9febdb98859ab79554910c8d597325824d8caf9
+FROM registry.redhat.io/rhel9/redis-6@sha256:d2a2d30e3058dc2dc6688b927bc0b2ccfe26fb97e076d6863c9f8bf17a6e95f7
 
 USER root
 
