@@ -92,6 +92,20 @@ func main() {
 	var options []grpc.ServerOption
 	mf := prometheus.MetricFactory{}
 
+	// RHTAS Tracing - DO NOT REMOVE
+	// ========================================
+	shutdownTracing, tracingServerOption, err := setupTracing(ctx)
+	if err != nil {
+		klog.Exitf("Failed to initialize OpenTelemetry tracing: %v", err)
+	}
+	defer func() {
+		if err := shutdownTracing(context.Background()); err != nil {
+			klog.Errorf("Error shutting down tracing: %v", err)
+		}
+	}()
+	options = append(options, tracingServerOption)
+	// ========================================
+
 	if *maxMsgSize > 0 {
 		options = append(options, grpc.MaxRecvMsgSize(*maxMsgSize))
 	}
