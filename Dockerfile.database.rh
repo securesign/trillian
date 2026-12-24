@@ -1,6 +1,8 @@
-FROM registry.redhat.io/rhel9/mariadb-105@sha256:44492636576e94ef718bd6ea633380d5aa9b9c37e3325482e52aed9e15401ee3
+FROM registry.redhat.io/rhel9/mariadb-105@sha256:c672d3ef643b6048765373ef779e240189b242144f00edd4247a46c452901f63
 
 USER root
+
+RUN update-crypto-policies --set DEFAULT:PQ
 
 COPY examples/deployment/docker/db_server/mysql.cnf /etc/mysql/conf.d/trillian.cnf
 COPY storage/mysql/schema/storage.sql /docker-entrypoint-initdb.d/storage.sql
@@ -18,4 +20,3 @@ LABEL io.openshift.tags="trillian database trusted-signer"
 LABEL summary="Provides the backing database for running trillian"
 LABEL com.redhat.component="trillian_db"
 LABEL name="rhtas/trillian-database-rhel9"
-
